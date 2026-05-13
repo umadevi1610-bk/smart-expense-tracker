@@ -1,0 +1,56 @@
+<html>
+<body>
+<form>
+<div>
+<label>EMAIL</label><br>
+<input type = "email" placeholder = "email here" /><br><br>
+<label>PASSWORD</label><br>
+<input type = "password" placeholder = "password here" /><br><br>
+<label><input type = "checkbox" />REMEMBER MEEE</label>
+<br><br>
+</div>
+</form>
+<button type ="button" id = "btn">LOGIN</button>
+<script>
+var btn = document.getElementById("btn");
+btn.onclick = function(){
+alert("success fully login");
+document.body.style.backgroundColor = "yellow";
+}
+</script>
+<h3 style = "border:2px solid red">hello</h3>
+</body>
+</html>
+<style>
+ div{
+background-color:blue;
+margin:20px 130px;
+border:solid 10px;
+padding:50px}
+button{
+align-items:center;
+border:solid 2px;
+color:darkred;
+margin:40px 700px;
+padding:10px;
+}
+
+import React, { useState } from "react";
+
+function App() {
+  const [name, setName] = useState("");
+
+  return (
+    <div>
+      <input 
+        type="text"
+        placeholder="Enter name"
+        onChange={(e) => setName(e.target.value)}
+      />
+
+      <h1>{name}</h1>
+    </div>
+  );
+}
+
+export default App;

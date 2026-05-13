@@ -1,0 +1,16 @@
+“Good morning sir/madam.
+My name is Umadevi Balakrishnan.
+I am a final year B.Sc Computer Science student, and I’m an aspiring Full Stack Developer.”
+
+“I have a strong foundation in frontend technologies like HTML, CSS, JavaScript, and React.
+On the backend side, I’m currently working with Node.js and Express, and I have good hands-on experience with MongoDB.”
+
+“I have built full stack projects where I handled both frontend and backend, including user authentication, database integration, and REST APIs.
+Through these projects, I gained a clear understanding of end-to-end application flow.”
+
+“Along with MERN stack, I also have basic knowledge of Java, SQL, and core computer science concepts like OOPS and DBMS, which I’m continuously improving.”
+
+“I enjoy learning new technologies, solving problems, and adapting quickly to new environments.
+I’m looking for an opportunity where I can grow as a developer, contribute to real-time projects, and continuously enhance my technical skills.”
+
+“Thank you for giving me this opportunity.”
